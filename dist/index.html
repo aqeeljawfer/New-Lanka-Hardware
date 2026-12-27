@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#320b5c">
+  <link rel="icon" type="image/jpeg" href="assets/nlh-logo.jpg">
+  <title>New Lanka Hardware | Billing &amp; Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="loginScreen" class="login-screen" hidden>
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="assets/nlh-logo.jpg" alt="New Lanka Hardware Logo" class="brand-logo login-logo">
+        <div>
+          <b id="loginStoreName">NEW LANKA HARDWARE</b>
+          <small id="loginTagline">Billing &amp; Inventory System</small>
+        </div>
+      </div>
+      <form id="loginForm" class="login-form">
+        <div class="field">
+          <label for="loginUsername">Username</label>
+          <input id="loginUsername" name="username" type="text" autocomplete="username" placeholder="Enter username" required autofocus>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+        </div>
+        <div id="loginError" class="login-error" hidden></div>
+        <button type="submit" class="btn primary full" id="loginSubmit">Sign in</button>
+      </form>
+      <p class="login-note">Authorized staff only. Contact your administrator for account access.</p>
+    </div>
+  </div>
+
+  <div id="appShell" class="shell" hidden>
+    <aside id="sidebar">
+      <a class="brand" href="#dashboard">
+        <img src="assets/nlh-logo.jpg" alt="New Lanka Hardware" class="brand-logo">
+        <div>
+          <b id="brandName">NEW LANKA HARDWARE</b>
+          <small id="brandTagline">Hardware &amp; Building Materials</small>
+        </div>
+      </a>
+      <nav id="nav"></nav>
+      <div class="sidebar-foot">
+        <div class="avatar" id="sidebarAvatar">NLH</div>
+        <div class="sidebar-user">
+          <b id="sidebarUser">Owner</b>
+          <small id="sidebarRole">Super Admin</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header>
+        <button class="icon-btn mobile-menu" id="menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">
+          <span id="crumbBrand">New Lanka Hardware</span>
+          <span class="slash">/</span>
+          <strong id="crumb">Dashboard</strong>
+        </div>
+        <div class="header-right">
+          <span class="today" id="today"></span>
+          <div id="userChip" class="user-chip"></div>
+          <button class="icon-btn" id="passwordButton" title="Change password" aria-label="Change password"></button>
+          <button class="icon-btn" id="backupButton" title="Data backup" aria-label="Data backup"></button>
+          <button class="btn small" id="logoutButton" title="Sign out">Sign out</button>
+        </div>
+      </header>
+      <main id="app"></main>
+    </div>
+  </div>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" role="status"></div>
+  <div id="printArea"></div>
+  <script src="app.js"></script>
+</body>
+</html>
